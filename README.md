@@ -574,6 +574,60 @@ These values are useful for checking a fresh run against the manuscript/Suppleme
 
 Small differences in last digits may occur with software-version changes or Monte Carlo variation, but material discrepancies should trigger a data/parameterization audit rather than being silently accepted.
 
+# Fluoride Varnish Meta-Analysis: Decomposition and Sensitivity Analyses
+
+This folder contains Python scripts that reproduce selected results from the fluoride varnish meta-analysis and extend the analysis to examine how estimated treatment effects changed from 2005 to 2025. The Bayesian meta-regression uses data from 25 trials and separates residual time trends from changes in the mix of comparators and, in the extended models, dentition. The scripts also examine small-study effects and predictive assurance for a future trial.
+
+## Data and models
+
+The trial-level data and coding rules are in [`data.py`](data.py). The dataset was assembled from the [FluorideVarnish repository](https://github.com/BraniV/FluorideVarnish) and the manuscript. The scripts use the local dataset and require no separate data download.
+
+[`model.py`](model.py) defines the core hierarchical log-ratio meta-regression, including Taylor-law estimation of missing arm-level standard deviations, adjustments for cluster designs, and rounding variance. [`model_ext.py`](model_ext.py) defines additional models used in the sensitivity analyses.
+
+## Installation
+
+Run these commands from the directory containing `requirements.txt` and `run_all.py`. Python 3.12 is recommended.
+
+```bash
+python -m venv .venv
+```
+
+Activate the environment using `.venv\Scripts\Activate.ps1` in Windows PowerShell or `source .venv/bin/activate` on macOS or Linux. Then install the dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+## Run the analyses
+
+```bash
+python run_all.py
+```
+
+This runs the analyses in sequence and rewrites `results_log.txt`. The extension analysis also rewrites `extended_results.json`. The full run fits several Bayesian models and may take time. To run a single analysis, use its script name, for example `python extend.py`.
+
+| Script | Analysis |
+| --- | --- |
+| `repro.py` | Reproduces the Taylor-law summary and selected manuscript meta-regression fits. |
+| `extend.py` | Extends the 2005–2025 decomposition to include dentition, alternative mixed-dentition coding, heavy-tailed random effects, and a small-study term. |
+| `ss_check.py` | Checks sensitivity of the small-study term to trial inclusion. |
+| `check_gugwad.py` | Checks sensitivity to the Gugwad trial. |
+| `check_assurance.py` | Calculates predictive assurance and sample size for a future trial. |
+| `check_Bcoding.py` | Examines alternative comparator classifications. |
+| `check_burden.py` | Examines annualized control-arm caries burden as a continuous comparator measure. |
+| `check_tagliaferro.py` | Checks sensitivity to the Tagliaferro trial. |
+| `check_priors.py` | Checks sensitivity to prior specifications. |
+
+## Results and reproducibility
+
+- [`RESULTS_extended_decomposition.md`](RESULTS_extended_decomposition.md) describes the extended models and summarizes their results.
+- [`sensitivity_tables.txt`](sensitivity_tables.txt) contains the supplied sensitivity tables.
+- [`extended_results.json`](extended_results.json) contains machine-readable posterior summaries.
+- [`results_log.txt`](results_log.txt) records the output of the analysis scripts.
+
+The PyMC sampler uses the fixed seed `20261109`. Small numerical differences can occur across dependency versions and platforms. The scripts reuse the Taylor-law posterior in `taylor.pkl` when present. Move that file aside before running the analyses if you want to refit the Taylor-law model from the trial data.
+
+The decomposition describes associations across trials. Its components should be interpreted in light of the overlap among trial era, comparator type, and dentition.
 ---
 
 # Reproducibility conventions
