@@ -1,0 +1,227 @@
+
+======================================================================
+[1/7] repro.py  (17:45:52)
+======================================================================
+Taylor law on 18 trials: {'c0': 1.546, 'c1': 0.91, 'sw': 0.818, 'se': 0.398}
+('t',) {'t': '0.087 [0.002, 0.182]; P>0=0.977'} tau 0.223 rhat max 1.0001521843282855 div 0
+('t', 'B') {'t': '0.045 [-0.052, 0.149]; P>0=0.825', 'B': '0.219 [-0.088, 0.514]; P>0=0.925'} tau 0.2 rhat max 1.0003955350429392 div 0
+
+======================================================================
+[2/7] extend.py  (17:48:02)
+======================================================================
+== M3  t+B (paper)
+  beta_t: 0.046 [-0.048, 0.153]; P>0=0.83
+  beta_B: 0.220 [-0.087, 0.516]; P>0=0.92
+  drift: 0.091 [-0.096, 0.305]; P>0=0.83
+  comp_B: 0.124 [-0.050, 0.355]; P>0=0.92
+  pi_B_2005_2025: 0.16 -> 0.80
+  total: 0.224 [0.032, 0.448]; P>0=0.99
+  share_B: 0.58
+  share_drift: 0.42
+  tau: 0.201
+  rhat_max: 1.0005
+  div: 0
+== M3D t+B+D
+  beta_t: 0.045 [-0.061, 0.159]; P>0=0.81
+  beta_B: 0.204 [-0.142, 0.528]; P>0=0.88
+  beta_D: 0.031 [-0.299, 0.387]; P>0=0.57
+  drift: 0.091 [-0.123, 0.317]; P>0=0.81
+  comp_B: 0.114 [-0.085, 0.368]; P>0=0.88
+  pi_B_2005_2025: 0.16 -> 0.80
+  comp_D: 0.010 [-0.151, 0.198]; P>0=0.57
+  pi_D_2005_2025: 0.17 -> 0.64
+  total: 0.229 [0.013, 0.464]; P>0=0.98
+  share_B: 0.53
+  share_D: 0.06
+  share_drift: 0.40
+  tau: 0.215
+  rhat_max: 1.0005
+  div: 1
+== M3D Zeng D=0
+  beta_t: 0.047 [-0.058, 0.160]; P>0=0.82
+  beta_B: 0.214 [-0.119, 0.525]; P>0=0.91
+  beta_D: 0.004 [-0.306, 0.337]; P>0=0.51
+  drift: 0.094 [-0.115, 0.320]; P>0=0.82
+  comp_B: 0.119 [-0.073, 0.363]; P>0=0.90
+  pi_B_2005_2025: 0.16 -> 0.80
+  comp_D: 0.001 [-0.142, 0.152]; P>0=0.51
+  pi_D_2005_2025: 0.17 -> 0.58
+  total: 0.223 [0.012, 0.456]; P>0=0.98
+  share_B: 0.56
+  share_D: 0.01
+  share_drift: 0.42
+  tau: 0.214
+  rhat_max: 1.0005
+  div: 0
+== M3D Zeng D=1
+  beta_t: 0.042 [-0.065, 0.155]; P>0=0.79
+  beta_B: 0.194 [-0.171, 0.527]; P>0=0.87
+  beta_D: 0.064 [-0.276, 0.418]; P>0=0.64
+  drift: 0.084 [-0.130, 0.310]; P>0=0.79
+  comp_B: 0.110 [-0.104, 0.367]; P>0=0.87
+  pi_B_2005_2025: 0.16 -> 0.81
+  comp_D: 0.027 [-0.154, 0.241]; P>0=0.64
+  pi_D_2005_2025: 0.16 -> 0.70
+  total: 0.232 [0.022, 0.470]; P>0=0.98
+  share_B: 0.49
+  share_D: 0.14
+  share_drift: 0.37
+  tau: 0.216
+  rhat_max: 1.0013
+  div: 0
+== M3D t4 RE
+  beta_t: 0.040 [-0.065, 0.150]; P>0=0.78
+  beta_B: 0.221 [-0.120, 0.532]; P>0=0.91
+  beta_D: 0.040 [-0.279, 0.382]; P>0=0.60
+  drift: 0.080 [-0.131, 0.300]; P>0=0.78
+  comp_B: 0.123 [-0.074, 0.364]; P>0=0.91
+  pi_B_2005_2025: 0.16 -> 0.80
+  comp_D: 0.014 [-0.142, 0.200]; P>0=0.60
+  pi_D_2005_2025: 0.17 -> 0.64
+  total: 0.229 [0.023, 0.460]; P>0=0.98
+  share_B: 0.56
+  share_D: 0.08
+  share_drift: 0.35
+  tau: 0.241
+  rhat_max: 1.0024
+  div: 0
+== M3S t+B+SE
+  beta_t: 0.044 [-0.050, 0.145]; P>0=0.83
+  beta_B: 0.220 [-0.072, 0.505]; P>0=0.93
+  beta_ss: -0.910 [-1.829, -0.047]; P>0=0.02
+  drift: 0.087 [-0.100, 0.291]; P>0=0.83
+  comp_B: 0.124 [-0.041, 0.352]; P>0=0.93
+  pi_B_2005_2025: 0.16 -> 0.80
+  total: 0.218 [0.033, 0.433]; P>0=0.99
+  share_B: 0.60
+  share_drift: 0.40
+  tau: 0.188
+  rhat_max: 1.0008
+  div: 8
+== M3DS t+B+D+SE
+  beta_t: 0.041 [-0.059, 0.150]; P>0=0.79
+  beta_B: 0.198 [-0.122, 0.519]; P>0=0.89
+  beta_D: 0.050 [-0.267, 0.385]; P>0=0.62
+  beta_ss: -0.909 [-1.877, -0.031]; P>0=0.02
+  drift: 0.082 [-0.118, 0.300]; P>0=0.79
+  comp_B: 0.111 [-0.076, 0.354]; P>0=0.89
+  pi_B_2005_2025: 0.16 -> 0.80
+  comp_D: 0.017 [-0.139, 0.205]; P>0=0.62
+  pi_D_2005_2025: 0.17 -> 0.64
+  total: 0.222 [0.024, 0.458]; P>0=0.99
+  share_B: 0.53
+  share_D: 0.10
+  share_drift: 0.37
+  tau: 0.200
+  rhat_max: 1.0008
+  div: 0
+== M1D t+D
+  beta_t: 0.072 [-0.030, 0.178]; P>0=0.92
+  beta_D: 0.104 [-0.205, 0.436]; P>0=0.74
+  drift: 0.145 [-0.061, 0.356]; P>0=0.92
+  comp_D: 0.039 [-0.099, 0.241]; P>0=0.74
+  pi_D_2005_2025: 0.17 -> 0.64
+  total: 0.191 [-0.004, 0.407]; P>0=0.97
+  share_D: 0.25
+  share_drift: 0.75
+  tau: 0.232
+  rhat_max: 1.0005
+  div: 1
+
+======================================================================
+[3/7] ss_check.py  (17:53:55)
+======================================================================
+no Gugwad | t: 0.045 [-0.047, 0.146]; P>0=0.83 | B: 0.217 [-0.088, 0.504]; P>0=0.93 | ss: -0.764 [-1.755, 0.269]; P>0=0.07 | comp: 0.120 [-0.053, 0.345]; P>0=0.93 | div 10
+arm-level only (no PF trials) | t: 0.026 [-0.078, 0.146]; P>0=0.69 | B: 0.236 [-0.063, 0.528]; P>0=0.94 | ss: -0.852 [-1.859, 0.195]; P>0=0.05 | comp: 0.120 [-0.034, 0.348]; P>0=0.94 | div 0
+[0.56 0.17 0.11 0.47 0.12 0.19 0.12 0.42 0.16 0.32 0.28 0.57 0.16 0.16
+ 0.09 0.25 0.08 0.24 0.18 0.21 0.76 0.17 0.15 0.38 1.66] ['Koch', 'Modeer', 'Clark', 'Tewari', 'Bravo', 'Skold', 'Arruda', 'Tagliaferro', 'Milsom', 'Agouropoulos', 'Oliveira', 'Jiang', 'Munoz-Millan', 'Latifi-Xhemajli', 'McMahon', 'Wang', 'Wu', 'Turska-Szybka', 'Jayasinghe', 'Zeng', 'Ghasemi', 'Holm', 'Borutta', 'Hardman', 'Gugwad']
+
+======================================================================
+[4/7] check_gugwad.py  (17:55:06)
+======================================================================
+== Historical synthesis (scale-bridging, normal RE)
+  13 trials: pooled PF 0.398 [0.255, 0.535]; P>0=1.00 | tau 0.281 | predictive PF 0.399 [-0.167, 0.707]; P>0=0.95 | rhat_max=1.0007, div=0
+  12 trials, without Gugwad: pooled PF 0.392 [0.250, 0.525]; P>0=1.00 | tau 0.284 | predictive PF 0.393 [-0.186, 0.701]; P>0=0.94 | rhat_max=1.0016, div=0
+== Temporal models, 24 trials without Gugwad
+  ('t',): {'t': '0.087 [0.003, 0.181]; P>0=0.98'} | rhat_max=1.0007, div=2
+  ('t', 'B'): {'t': '0.049 [-0.048, 0.159]; P>0=0.84', 'B': '0.206 [-0.109, 0.505]; P>0=0.91', 'comparator component 2005-2025': '0.114 [-0.063, 0.344]; P>0=0.91'} | rhat_max=1.0012, div=2
+
+======================================================================
+[5/7] check_assurance.py  (17:57:51)
+======================================================================
+===== LOO weights 0.28/0.72
+-- ordinary care: predictive PF median 34.2% [-16.1%, 59.0%]; P(PF>0)=0.93 (ceiling of one-sided assurance)
+   n/arm for 80% power: at predictive median 260; at historical PF 40% 190
+   n | power@median (2-sided, paper) | assurance 2-sided (paper) | assurance 1-sided | assurance 1-sided, control mean uncertain | power@40% | assurance at n powered for 40%
+     100 | 0.42 | 0.43 | 0.42 | 0.42 | 0.55 |
+     200 | 0.70 | 0.62 | 0.61 | 0.60 | 0.84 |
+     400 | 0.94 | 0.78 | 0.75 | 0.74 | 0.99 |
+     800 | 1.00 | 0.86 | 0.83 | 0.83 | 1.00 |
+    1600 | 1.00 | 0.91 | 0.87 | 0.87 | 1.00 |
+   trial powered at 80% for PF 40% (n=190/arm): one-sided assurance 0.59
+-- organized prevention: predictive PF median 17.0% [-33.1%, 49.6%]; P(PF>0)=0.81 (ceiling of one-sided assurance)
+   n/arm for 80% power: at predictive median 1120; at historical PF 40% 190
+   n | power@median (2-sided, paper) | assurance 2-sided (paper) | assurance 1-sided | assurance 1-sided, control mean uncertain | power@40% | assurance at n powered for 40%
+     100 | 0.13 | 0.23 | 0.20 | 0.21 | 0.55 |
+     200 | 0.22 | 0.36 | 0.31 | 0.32 | 0.84 |
+     400 | 0.39 | 0.51 | 0.44 | 0.44 | 0.99 |
+     800 | 0.66 | 0.64 | 0.56 | 0.55 | 1.00 |
+    1600 | 0.92 | 0.75 | 0.64 | 0.64 | 1.00 |
+   trial powered at 80% for PF 40% (n=190/arm): one-sided assurance 0.31
+===== prequential weights 0.45/0.55
+-- ordinary care: predictive PF median 31.2% [-22.0%, 58.0%]; P(PF>0)=0.91 (ceiling of one-sided assurance)
+   n/arm for 80% power: at predictive median 310; at historical PF 40% 190
+   n | power@median (2-sided, paper) | assurance 2-sided (paper) | assurance 1-sided | assurance 1-sided, control mean uncertain | power@40% | assurance at n powered for 40%
+     100 | 0.36 | 0.39 | 0.37 | 0.38 | 0.55 |
+     200 | 0.61 | 0.57 | 0.55 | 0.54 | 0.84 |
+     400 | 0.89 | 0.72 | 0.69 | 0.68 | 0.99 |
+     800 | 0.99 | 0.82 | 0.78 | 0.77 | 1.00 |
+    1600 | 1.00 | 0.88 | 0.83 | 0.82 | 1.00 |
+   trial powered at 80% for PF 40% (n=190/arm): one-sided assurance 0.54
+-- organized prevention: predictive PF median 17.6% [-33.7%, 50.5%]; P(PF>0)=0.81 (ceiling of one-sided assurance)
+   n/arm for 80% power: at predictive median 1040; at historical PF 40% 190
+   n | power@median (2-sided, paper) | assurance 2-sided (paper) | assurance 1-sided | assurance 1-sided, control mean uncertain | power@40% | assurance at n powered for 40%
+     100 | 0.14 | 0.24 | 0.21 | 0.21 | 0.55 |
+     200 | 0.23 | 0.37 | 0.33 | 0.33 | 0.84 |
+     400 | 0.41 | 0.52 | 0.46 | 0.45 | 0.99 |
+     800 | 0.69 | 0.65 | 0.57 | 0.56 | 1.00 |
+    1600 | 0.94 | 0.76 | 0.65 | 0.65 | 1.00 |
+   trial powered at 80% for PF 40% (n=190/arm): one-sided assurance 0.32
+
+======================================================================
+[6/7] check_Bcoding.py  (17:59:23)
+======================================================================
+== (a) hard codes (should match M3: b_t 0.045, b_B 0.220, comparator 0.125)
+  hard codes: b_t 0.045 [-0.050, 0.151]; P>0=0.82 | b_B 0.221 [-0.088, 0.513]; P>0=0.93 | comparator 0.126 [-0.052, 0.359]; P>0=0.93 | share 0.59 | rhat_max=1.0005, div=1
+== (b) ambiguous codes marginalized: {'Tagliaferro': 0.5, 'Turska-Szybka': 0.5, 'Ghasemi': 0.5}
+  soft codes: b_t 0.040 [-0.052, 0.141]; P>0=0.81 | b_B 0.268 [-0.036, 0.566]; P>0=0.96 | comparator 0.128 [-0.019, 0.359]; P>0=0.96 | share 0.63 | rhat_max=1.0006, div=1
+== (c) leave one B = 1 trial out (M3)
+  without Tagliaferro   : b_B 0.240 [-0.079, 0.548]; P>0=0.94 | comparator 0.142 [-0.047, 0.394]; P>0=0.94 | share 0.63
+  without Agouropoulos  : b_B 0.199 [-0.124, 0.498]; P>0=0.90 | comparator 0.111 [-0.074, 0.344]; P>0=0.90 | share 0.54
+  without Jiang         : b_B 0.199 [-0.119, 0.494]; P>0=0.90 | comparator 0.110 [-0.071, 0.346]; P>0=0.90 | share 0.55
+  without Munoz-Millan  : b_B 0.237 [-0.095, 0.553]; P>0=0.92 | comparator 0.128 [-0.054, 0.373]; P>0=0.92 | share 0.59
+  without McMahon       : b_B 0.170 [-0.161, 0.482]; P>0=0.86 | comparator 0.090 [-0.092, 0.325]; P>0=0.86 | share 0.51
+  without Wu            : b_B 0.232 [-0.120, 0.559]; P>0=0.92 | comparator 0.124 [-0.067, 0.373]; P>0=0.91 | share 0.57
+  without Turska-Szybka : b_B 0.243 [-0.084, 0.552]; P>0=0.94 | comparator 0.129 [-0.046, 0.368]; P>0=0.93 | share 0.59
+  without Zeng          : b_B 0.200 [-0.128, 0.508]; P>0=0.89 | comparator 0.105 [-0.075, 0.336]; P>0=0.89 | share 0.56
+  without Ghasemi       : b_B 0.234 [-0.070, 0.523]; P>0=0.94 | comparator 0.123 [-0.039, 0.352]; P>0=0.94 | share 0.58
+
+======================================================================
+[7/7] check_burden.py  (18:07:48)
+======================================================================
+== t + burden
+  b_t 0.082 [-0.002, 0.172]; P>0=0.97
+  b_C (per SD burden) -0.096 [-0.243, 0.060]; P>0=0.10
+  burden trend g1 -0.102 [-0.437, 0.223]; P>0=0.26 (x0.90 per decade)
+  drift 0.165 [-0.005, 0.345]; P>0=0.97
+  burden component 0.011 [-0.051, 0.112]; P>0=0.69
+  total 0.182 [-0.002, 0.374]; P>0=0.97 | shares burden/drift 0.10/0.90 | rhat_max=1.0019, div=1
+== t + B + burden
+  b_t 0.045 [-0.050, 0.151]; P>0=0.83
+  b_C (per SD burden) -0.089 [-0.234, 0.058]; P>0=0.11
+  burden trend g1 -0.107 [-0.436, 0.213]; P>0=0.25 (x0.90 per decade)
+  drift 0.091 [-0.100, 0.303]; P>0=0.83
+  burden component 0.010 [-0.044, 0.108]; P>0=0.70
+  b_B 0.197 [-0.105, 0.476]; P>0=0.91
+  B component 0.111 [-0.063, 0.330]; P>0=0.91
+  total 0.227 [0.033, 0.444]; P>0=0.99 | shares burden/B/drift 0.08/0.51/0.41 | rhat_max=1.0007, div=0

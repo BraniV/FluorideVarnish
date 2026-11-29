@@ -1,0 +1,86 @@
+Fluoride varnish: sensitivity analyses (25 trials, 2005-2025 decomposition)
+
+Table 1. Reproduction check
+Quantity                         Manuscript                        This code 
+Taylor law c1, sigma_w, sigma_e  0.91, 0.82, 0.40                  0.91, 0.82, 0.40
+M1 slope                         0.087 [0.001, 0.180]; P = 0.976   0.087 [0.002, 0.182]; P = 0.977
+M3 beta_1                        0.045 [-0.050, 0.153]; P = 0.826  0.045 [-0.052, 0.149]; P = 0.825
+M3 beta_B                        0.220 [-0.100, 0.516]; P = 0.919  0.219 [-0.088, 0.514]; P = 0.925
+Comparator component             0.125 [-0.059, 0.358]; P = 0.919  0.126 [-0.052, 0.359]; P = 0.93
+
+
+Table 2. Comparator (B) by dentition and era]
+Era                   Dentition  B = 0                 B = 1
+------------------------------------------------------------
+Historical (to 2012)  Permanent  12                    1 (Tagliaferro)
+Contemporary          Permanent  2 (Wang, Jayasinghe)  2 (Wu, Ghasemi)
+Contemporary          Mixed      0                     1 (Zeng)
+Contemporary          Primary    2 (Oliveira, Latifi)  5
+Primary dentition occurs only in contemporary trials, so its effect is estimated from 11
+trials.
+
+Table 3. Decomposition of the 2005-2025 change: dentition and small-study effects
+Model                         Residual drift   Comparator (B)                   Dentition (D)    Small-study coef.     Shares B / D / drift
+-------------------------------------------------------------------------------------------------------------------------------------------
+M3: t + B (manuscript)        0.089; P = 0.82  0.126 [-0.048, 0.352]; P = 0.93  -                -                     0.59 / - / 0.41
+t + B + D                     0.087; P = 0.80  0.115 [-0.089, 0.373]; P = 0.89  0.011; P = 0.58  -                     0.54 / 0.07 / 0.39
+t + B + D, Zeng = primary     0.084; P = 0.79  0.110; P = 0.87                  0.024; P = 0.64  -                     0.50 / 0.13 / 0.37
+t + B + D, Zeng = permanent   0.096; P = 0.82  0.123; P = 0.91                  0.001; P = 0.51  -                     0.56 / 0.01 / 0.43
+t + B + D, t4 random effects  0.079; P = 0.77  0.124; P = 0.91                  0.012; P = 0.59  -                     0.57 / 0.08 / 0.35
+t + B + SE                    0.089; P = 0.83  0.124 [-0.047, 0.357]; P = 0.93  -                -0.90 [-1.84, -0.03]  0.59 / - / 0.41
+t + B + D + SE                0.082; P = 0.79  0.111 [-0.076, 0.354]; P = 0.89  0.017; P = 0.62  -0.91 [-1.88, -0.03]  0.53 / 0.10 / 0.37
+t + B + SE, without Gugwad    0.090; P = 0.83  0.120 [-0.053, 0.345]; P = 0.93  -                -0.76 [-1.76, 0.27]   -
+t + B + SE, arm-level only    0.052; P = 0.69  0.120 [-0.034, 0.348]; P = 0.94  -                -0.85 [-1.86, 0.20]   -
+t + D (no comparator)         0.145; P = 0.92  -                                0.039; P = 0.74  -                     - / 0.25 / 0.75
+Log-ratio units; median [95% CrI]; P = posterior probability > 0. Adding dentition or trial size barely changes the comparator component.
+
+Table 4. Gugwad (reported prevented fraction 1.88)
+Analysis                     Pooled PF                                   tau    Predictive PF, new trial
+--------------------------------------------------------------------------------------------------------
+13 historical trials         0.398 [0.255, 0.535]                        0.281  0.399 [-0.167, 0.707]; P = 0.95
+12 trials, without Gugwad    0.392 [0.250, 0.525]                        0.284  0.393 [-0.186, 0.701]; P = 0.94
+Temporal M1, without Gugwad  slope 0.088 [0.002, 0.181]; P = 0.98
+Temporal M3, without Gugwad  comparator 0.116 [-0.059, 0.342]; P = 0.91
+*Removing Gugwad changes no conclusion.
+
+Table 5. Assurance of a new trial in 2026
+                                              Ordinary care  Organized prevention
+---------------------------------------------------------------------------------
+Predictive median prevented fraction          34.2%          17.1%
+Maximum possible assurance, P(PF > 0)         0.94           0.81
+n per arm for 80% power at predictive median  260            1100
+n per arm for 80% power at historical 40%     190            190
+Assurance of that 190-per-arm trial           0.60           0.31
+Assurance at 800 per arm                      0.84           0.56
+Assurance at 1600 per arm                     0.88           0.65
+
+
+Success = significant benefit. A trial planned on the historical 40% effect is
+badly underpowered, especially against organized prevention.
+
+Table 6. Uncertainty in the comparator code B (model M3)
+Analysis                                       beta_B  Comparator component             Share
+---------------------------------------------------------------------------------------------
+All codes as in manuscript                     0.219   0.126 [-0.052, 0.359]; P = 0.93  0.59
+Tagliaferro, Turska-Szybka, Ghasemi uncertain  0.268   0.128 [-0.019, 0.359]; P = 0.96  0.63
+Without Tagliaferro                            0.240   0.142; P = 0.94                  0.63
+Without Agouropoulos                           0.199   0.111; P = 0.90                  0.54
+Without Jiang                                  0.199   0.110; P = 0.90                  0.55
+Without Munoz-Millan                           0.237   0.128; P = 0.92                  0.59
+Without McMahon                                0.170   0.090; P = 0.86                  0.51
+Without Wu                                     0.232   0.124; P = 0.91                  0.57
+Without Turska-Szybka                          0.243   0.129; P = 0.93                  0.59
+Without Zeng                                   0.200   0.105; P = 0.89                  0.56
+Without Ghasemi                                0.234   0.123; P = 0.94                  0.58
+
+No single trial or debatable code drives the comparator result. Note: Cochrane lists
+Tagliaferro's control as no treatment.
+
+Table 7. Control-arm caries burden as a continuous comparator
+Model           Burden coef. (per SD)   Burden trend / decade  Burden component       B component                      Shares burden / B / drift
+------------------------------------------------------------------------------------------------------------------------------------------------
+t + burden      -0.096 [-0.243, 0.060]  x0.90                  0.011 [-0.051, 0.112]  -                                0.10 / - / 0.90
+t + B + burden  -0.089 [-0.234, 0.058]  x0.90                  0.010 [-0.044, 0.108]  0.111 [-0.063, 0.330]; P = 0.91  0.08 / 0.51 / 0.41
+
+More control-arm caries goes with a bigger benefit, but burden per year barely changes over time, so it explains little. The B result holds.
+
