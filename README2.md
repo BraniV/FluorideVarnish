@@ -1,8 +1,8 @@
-# Recovered computational framework (`recovered_framework/`)
+# Gibbs_Stack_S1_S3 framework 
 
-This folder reconstructs, **from scratch in pure NumPy/SciPy**, the components of the
+This folder reconstructs, **in pure NumPy/SciPy**, the components of the
 paper *"Treatment Effects in a Changing Standard of Care"* that the manuscript describes
-as its core methodology but that were not present as code in the repository: the
+as its core methodology: the
 **exact Gibbs–slice sampler**, the **three simulation studies (S1–S3)** including the
 misspecification scenarios, and the **seven temporal structures with leave-one-out
 predictive stacking, prequential scoring, and chronological validation**.
