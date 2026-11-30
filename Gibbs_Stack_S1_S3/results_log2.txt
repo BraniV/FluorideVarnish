@@ -1,0 +1,133 @@
+
+========================================================================
+gibbs_historical.py  (19:43:17)
+========================================================================
+RECONSTRUCTED Gibbs-slice sampler, 9 historical trials, Half-N(0,0.5^2)
+  pooled PF        : 0.390 [0.215, 0.560]    (paper 0.389 [0.215,0.556])
+  tau              : 0.306 [0.107, 0.683]    (paper 0.302 [0.100,0.661])
+  P(benefit)=P(th_new<0)   : 0.921   (paper 0.927)
+  P(PF_new>0.20)           : 0.802   (paper 0.809)
+  split-Rhat(mu)           : 1.0006
+
+
+========================================================================
+sim_s1.py  (19:43:18)
+========================================================================
+pi0=-2.270 pi1=1.070  Dpi_true=0.450  comp_true(comparator)=0.135
+--------------------------------------------------------------------------------------------------------------------------------------------
+K=20 null             | DECOMP drift bias +0.007 cov 0.925 P>0 0.52 | comp bias +0.000 cov 0.995 P>0 0.51 | TIME-ONLY cov 0.940 P>0 0.52
+K=20 comparator only  | DECOMP drift bias +0.015 cov 0.940 P>0 0.54 | comp bias -0.059 cov 0.900 P>0 0.72 | TIME-ONLY cov 0.920 P>0 0.67
+K=20 direct only      | DECOMP drift bias +0.003 cov 0.975 P>0 0.90 | comp bias +0.001 cov 0.995 P>0 0.51 | TIME-ONLY cov 0.960 P>0 0.92
+K=20 both             | DECOMP drift bias +0.001 cov 0.960 P>0 0.72 | comp bias -0.028 cov 0.955 P>0 0.68 | TIME-ONLY cov 0.935 P>0 0.81
+K=40 null             | DECOMP drift bias -0.002 cov 0.985 P>0 0.49 | comp bias +0.004 cov 0.975 P>0 0.52 | TIME-ONLY cov 0.965 P>0 0.50
+K=40 comparator only  | DECOMP drift bias +0.002 cov 0.955 P>0 0.50 | comp bias -0.021 cov 0.945 P>0 0.88 | TIME-ONLY cov 0.860 P>0 0.72
+K=40 direct only      | DECOMP drift bias -0.011 cov 0.965 P>0 0.96 | comp bias +0.001 cov 0.970 P>0 0.50 | TIME-ONLY cov 0.960 P>0 0.97
+K=40 both             | DECOMP drift bias +0.012 cov 0.910 P>0 0.83 | comp bias -0.022 cov 0.920 P>0 0.77 | TIME-ONLY cov 0.870 P>0 0.92
+
+
+========================================================================
+sim_s2.py  (19:43:28)
+========================================================================
+== 9 arm + 4 PF, gaussian errors (truth mu=-0.5) ==
+  arm-level only           bias +0.005  RMSE 0.124  cov 0.948  width 0.536
+  transformation log(1-z)  bias +0.032  RMSE 0.105  cov 0.965  width 0.460
+  Gaussian on PF           bias -0.020  RMSE 0.108  cov 0.955  width 0.478
+  scale-bridging           bias +0.000  RMSE 0.101  cov 0.975  width 0.454
+== 9 arm + 4 PF, skewed errors (truth mu=-0.5) ==
+  arm-level only           bias +0.011  RMSE 0.119  cov 0.965  width 0.521
+  transformation log(1-z)  bias +0.076  RMSE 0.152  cov 0.948  width 0.522
+  Gaussian on PF           bias +0.054  RMSE 0.248  cov 0.932  width 0.523
+  scale-bridging           bias +0.042  RMSE 0.134  cov 0.965  width 0.495
+
+
+========================================================================
+sim_s3.py  (19:43:47)
+========================================================================
+== correct models ==
+   RMSE : CC 0.0552  naive 0.0520  SI 0.0501  BC 0.0501
+   cover: CC 0.963  naive 0.956  SI 0.950  BC 0.969
+   BC reduces RMSE vs CC by 9%   (paper: 14% correct; 11-17% misspecified)
+== ICC ~ U(0.15,0.35) [misspecified] ==
+   RMSE : CC 0.0613  naive 0.0622  SI 0.0566  BC 0.0564
+   cover: CC 0.950  naive 0.975  SI 0.988  BC 0.988
+   BC reduces RMSE vs CC by 8%   (paper: 14% correct; 11-17% misspecified)
+
+
+========================================================================
+data.py  (19:43:59)
+========================================================================
+25 trials assembled. historical=13 contemporary=12; B=1: 9
+  Koch          1975  y=-1.492  SE=0.558  B=0
+  Modeer        1984  y=-0.392  SE=0.168  B=0
+  Holm          1984  y=-0.734  SE=0.163  B=0
+  Clark         1985  y=-0.247  SE=0.110  B=0
+  Tewari        1990  y=-1.368  SE=0.474  B=0
+  Borutta       1991  y=-0.400  SE=0.158  B=0
+  Bravo         1997  y=-0.556  SE=0.125  B=0
+  Skold         2005  y=-0.851  SE=0.192  B=0
+  Hardman       2007  y=-0.400  SE=0.673  B=0
+  Tagliaferro   2011  y=-0.546  SE=0.422  B=1
+  Milsom        2011  y=+0.046  SE=0.157  B=0
+  Gugwad        2011  y=-0.598  SE=0.800  B=0
+  Arruda        2012  y=-0.516  SE=0.118  B=0
+  Agouropoulos  2014  y=+0.050  SE=0.250  B=1
+  Oliveira      2014  y=-0.329  SE=0.200  B=0
+  Jiang         2014  y=+0.693  SE=0.650  B=1
+  Munoz         2018  y=-0.272  SE=0.164  B=1
+  Latifi        2019  y=-0.664  SE=0.163  B=0
+  McMahon       2020  y=+0.000  SE=0.091  B=1
+  Wu            2020  y=-0.237  SE=0.080  B=1
+  TurskaSzybka  2021  y=-0.405  SE=0.239  B=1
+  Wang          2022  y=-0.473  SE=0.246  B=0
+  Jayasinghe    2022  y=-0.273  SE=0.181  B=0
+  Zeng          2025  y=+0.045  SE=0.206  B=1
+  Ghasemi       2025  y=-1.386  SE=0.759  B=1
+
+
+========================================================================
+temporal.py  (19:43:59)
+========================================================================
+Temporal models on 25 assembled trials (approximate reconstruction of Table 10)
+
+  M0 constant        tau=0.23    PF0=0.310
+  M1 linear time     tau=0.21  t=+0.083[+0.000,+0.174];P>0=0.98  
+  M2 era step        tau=0.21  era=+0.232[+0.002,+0.473];P>0=0.98  
+  M3 time+prev       tau=0.18  t=+0.039[-0.052,+0.141];P>0=0.80 B=+0.236[-0.043,+0.508];P>0=0.95  
+  M4 prev only       tau=0.16  B=+0.298[+0.077,+0.521];P>0=0.99  
+  M5 GP drift        tau=0.21    
+  M6 GP drift+prev   tau=0.18  B=+0.277[+0.028,+0.520];P>0=0.98  
+
+Computing LOO and prequential predictive densities ...
+
+  Model              LOOscore  w_LOO |  PreqScore w_Preq
+  M0 constant          -12.38   0.00 |      -8.37   0.00
+  M1 linear time       -11.21   0.23 |      -7.45   0.00
+  M2 era step          -11.36   0.00 |         --     --
+  M3 time+prev         -10.73   0.00 |      -7.27   0.00
+  M4 prev only          -9.83   0.77 |      -6.53   1.00
+  M5 GP drift          -12.07   0.00 |      -8.72   0.00
+  M6 GP drift+prev     -10.55   0.00 |      -7.34   0.00
+
+
+========================================================================
+chrono.py  (19:44:04)
+========================================================================
+Chronological validation: fit <= cutoff, predict later (higher = better)
+
+-- cutoff 2012 --
+   M0 constant        score   -6.84  (predicting 12 later trials)
+   M1 linear time     score   -5.20  (predicting 12 later trials)
+   M2 era step        score   -8.73  (predicting 12 later trials)
+   M3 time+prev       score   -6.47  (predicting 12 later trials)
+   M4 prev only       score   -6.56  (predicting 12 later trials)
+   M5 GP drift        score   -6.86  (predicting 12 later trials)
+   M6 GP drift+prev   score   -7.24  (predicting 12 later trials)
+-- cutoff 2019 --
+   M0 constant        score   -3.00  (predicting 7 later trials)
+   M1 linear time     score   -1.87  (predicting 7 later trials)
+   M2 era step        score   -1.85  (predicting 7 later trials)
+   M3 time+prev       score   -1.66  (predicting 7 later trials)
+   M4 prev only       score   -1.34  (predicting 7 later trials)
+   M5 GP drift        score   -3.15  (predicting 7 later trials)
+   M6 GP drift+prev   score   -1.99  (predicting 7 later trials)
+

@@ -1,0 +1,10 @@
+== 9 arm + 4 PF, gaussian errors (truth mu=-0.5) ==
+  arm-level only           bias +0.005  RMSE 0.124  cov 0.948  width 0.536
+  transformation log(1-z)  bias +0.032  RMSE 0.105  cov 0.965  width 0.460
+  Gaussian on PF           bias -0.020  RMSE 0.108  cov 0.955  width 0.478
+  scale-bridging           bias +0.000  RMSE 0.101  cov 0.975  width 0.454
+== 9 arm + 4 PF, skewed errors (truth mu=-0.5) ==
+  arm-level only           bias +0.011  RMSE 0.119  cov 0.965  width 0.521
+  transformation log(1-z)  bias +0.076  RMSE 0.152  cov 0.948  width 0.522
+  Gaussian on PF           bias +0.054  RMSE 0.248  cov 0.932  width 0.523
+  scale-bridging           bias +0.042  RMSE 0.134  cov 0.965  width 0.495

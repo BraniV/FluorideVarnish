@@ -1,0 +1,20 @@
+Temporal models on 25 assembled trials (approximate reconstruction of Table 10)
+
+  M0 constant        tau=0.23    PF0=0.310
+  M1 linear time     tau=0.21  t=+0.083[+0.000,+0.174];P>0=0.98  
+  M2 era step        tau=0.21  era=+0.232[+0.002,+0.473];P>0=0.98  
+  M3 time+prev       tau=0.18  t=+0.039[-0.052,+0.141];P>0=0.80 B=+0.236[-0.043,+0.508];P>0=0.95  
+  M4 prev only       tau=0.16  B=+0.298[+0.077,+0.521];P>0=0.99  
+  M5 GP drift        tau=0.21    
+  M6 GP drift+prev   tau=0.18  B=+0.277[+0.028,+0.520];P>0=0.98  
+
+Computing LOO and prequential predictive densities ...
+
+  Model              LOOscore  w_LOO |  PreqScore w_Preq
+  M0 constant          -12.38   0.00 |      -8.37   0.00
+  M1 linear time       -11.21   0.23 |      -7.45   0.00
+  M2 era step          -11.36   0.00 |         --     --
+  M3 time+prev         -10.73   0.00 |      -7.27   0.00
+  M4 prev only          -9.83   0.77 |      -6.53   1.00
+  M5 GP drift          -12.07   0.00 |      -8.72   0.00
+  M6 GP drift+prev     -10.55   0.00 |      -7.34   0.00

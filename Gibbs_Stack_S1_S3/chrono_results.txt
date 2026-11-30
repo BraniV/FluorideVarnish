@@ -1,0 +1,18 @@
+Chronological validation: fit <= cutoff, predict later (higher = better)
+
+-- cutoff 2012 --
+   M0 constant        score   -6.84  (predicting 12 later trials)
+   M1 linear time     score   -5.20  (predicting 12 later trials)
+   M2 era step        score   -8.73  (predicting 12 later trials)
+   M3 time+prev       score   -6.47  (predicting 12 later trials)
+   M4 prev only       score   -6.56  (predicting 12 later trials)
+   M5 GP drift        score   -6.86  (predicting 12 later trials)
+   M6 GP drift+prev   score   -7.24  (predicting 12 later trials)
+-- cutoff 2019 --
+   M0 constant        score   -3.00  (predicting 7 later trials)
+   M1 linear time     score   -1.87  (predicting 7 later trials)
+   M2 era step        score   -1.85  (predicting 7 later trials)
+   M3 time+prev       score   -1.66  (predicting 7 later trials)
+   M4 prev only       score   -1.34  (predicting 7 later trials)
+   M5 GP drift        score   -3.15  (predicting 7 later trials)
+   M6 GP drift+prev   score   -1.99  (predicting 7 later trials)
