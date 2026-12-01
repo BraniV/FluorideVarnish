@@ -1,0 +1,98 @@
+{
+ "9+4|Gaussian|arm-level trials only": {
+  "bias": 0.00805586546478753,
+  "rmse": 0.11897120899449123,
+  "cover": 0.9415,
+  "width": 0.5260622292440511
+ },
+ "9+4|Gaussian|transformation log(1-z)": {
+  "bias": 0.03422061118037353,
+  "rmse": 0.10899942109262976,
+  "cover": 0.9405,
+  "width": 0.4518935989149027
+ },
+ "9+4|Gaussian|Gaussian on PF scale": {
+  "bias": -0.013467283077121224,
+  "rmse": 0.10757822666220924,
+  "cover": 0.948,
+  "width": 0.46889524970193713
+ },
+ "9+4|Gaussian|scale-bridging": {
+  "bias": -0.005737765780635349,
+  "rmse": 0.10359202474720298,
+  "cover": 0.9475,
+  "width": 0.4478425696661267
+ },
+ "9+4|skewed|arm-level trials only": {
+  "bias": 0.006463202000999718,
+  "rmse": 0.12259433120991793,
+  "cover": 0.9515,
+  "width": 0.5313670763773166
+ },
+ "9+4|skewed|transformation log(1-z)": {
+  "bias": 0.06634571650690256,
+  "rmse": 0.1441041728526528,
+  "cover": 0.941,
+  "width": 0.5195375751319989
+ },
+ "9+4|skewed|Gaussian on PF scale": {
+  "bias": 0.04020547476409985,
+  "rmse": 0.22898037476793634,
+  "cover": 0.934,
+  "width": 0.5251019234884066
+ },
+ "9+4|skewed|scale-bridging": {
+  "bias": 0.02248155956032592,
+  "rmse": 0.12916618487132517,
+  "cover": 0.953,
+  "width": 0.497407446031895
+ },
+ "6+7|Gaussian|arm-level trials only": {
+  "bias": 0.016529632198095938,
+  "rmse": 0.13950094612590883,
+  "cover": 0.971,
+  "width": 0.6667818982775574
+ },
+ "6+7|Gaussian|transformation log(1-z)": {
+  "bias": 0.052016750992663084,
+  "rmse": 0.10983210857138753,
+  "cover": 0.9365,
+  "width": 0.43508287963497766
+ },
+ "6+7|Gaussian|Gaussian on PF scale": {
+  "bias": 0.00740215449930749,
+  "rmse": 0.10307497178532095,
+  "cover": 0.9615,
+  "width": 0.4608553293354329
+ },
+ "6+7|Gaussian|scale-bridging": {
+  "bias": -0.004635941766808409,
+  "rmse": 0.09943563891198662,
+  "cover": 0.9595,
+  "width": 0.44421198802345735
+ },
+ "6+7|skewed|arm-level trials only": {
+  "bias": 0.007117653619081269,
+  "rmse": 0.14280173708590035,
+  "cover": 0.9605,
+  "width": 0.6708297266809246
+ },
+ "6+7|skewed|transformation log(1-z)": {
+  "bias": 0.08424111982121542,
+  "rmse": 0.14459781802308197,
+  "cover": 0.933,
+  "width": 0.5017249795790908
+ },
+ "6+7|skewed|Gaussian on PF scale": {
+  "bias": 0.06355888579430129,
+  "rmse": 0.24636164780627248,
+  "cover": 0.946,
+  "width": 0.5056792517034592
+ },
+ "6+7|skewed|scale-bridging": {
+  "bias": 0.026191644001758267,
+  "rmse": 0.12165428176512293,
+  "cover": 0.958,
+  "width": 0.4862277550515
+ }
+}

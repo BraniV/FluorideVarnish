@@ -1,0 +1,122 @@
+{
+ "correct models|complete case": {
+  "bias": -0.0036193196091996185,
+  "rmse": 0.06399345364653146,
+  "cover": 0.961,
+  "width": 0.27630082006428486
+ },
+ "correct models|naive": {
+  "bias": -0.004297121713231469,
+  "rmse": 0.062370190796464366,
+  "cover": 0.958,
+  "width": 0.2683873285609208
+ },
+ "correct models|single imputation": {
+  "bias": -0.002278954988695307,
+  "rmse": 0.05834455333517547,
+  "cover": 0.951,
+  "width": 0.24449067933504964
+ },
+ "correct models|Bayesian completion": {
+  "bias": -0.0022880601127143944,
+  "rmse": 0.05746636256251311,
+  "cover": 0.955,
+  "width": 0.24127079898733866
+ },
+ "negative-binomial SDs|complete case": {
+  "bias": -0.007619285468740297,
+  "rmse": 0.06429584595648889,
+  "cover": 0.954,
+  "width": 0.27612220579233426
+ },
+ "negative-binomial SDs|naive": {
+  "bias": -0.007795117128722726,
+  "rmse": 0.06275115938539337,
+  "cover": 0.95,
+  "width": 0.26697513080579155
+ },
+ "negative-binomial SDs|single imputation": {
+  "bias": -0.0060592923318987905,
+  "rmse": 0.05832946975553877,
+  "cover": 0.943,
+  "width": 0.24219643085506015
+ },
+ "negative-binomial SDs|Bayesian completion": {
+  "bias": -0.005913882584610511,
+  "rmse": 0.057927791310802626,
+  "cover": 0.944,
+  "width": 0.2402414723616725
+ },
+ "contemporary variances x3|complete case": {
+  "bias": -0.008555406055986129,
+  "rmse": 0.07008586242978847,
+  "cover": 0.958,
+  "width": 0.29955495850603864
+ },
+ "contemporary variances x3|naive": {
+  "bias": -0.009241878375066235,
+  "rmse": 0.07173304685399746,
+  "cover": 0.96,
+  "width": 0.3024122145887219
+ },
+ "contemporary variances x3|single imputation": {
+  "bias": -0.007295786165086535,
+  "rmse": 0.06442716123550292,
+  "cover": 0.951,
+  "width": 0.2676634544471766
+ },
+ "contemporary variances x3|Bayesian completion": {
+  "bias": -0.006412595377762097,
+  "rmse": 0.06243644359999103,
+  "cover": 0.951,
+  "width": 0.2643162289140354
+ },
+ "ICC ~ U(0.15,0.35)|complete case": {
+  "bias": -0.004954132366044057,
+  "rmse": 0.06362679368222136,
+  "cover": 0.962,
+  "width": 0.2783754809422699
+ },
+ "ICC ~ U(0.15,0.35)|naive": {
+  "bias": -0.00616935326441622,
+  "rmse": 0.07408345938657232,
+  "cover": 0.975,
+  "width": 0.3271351849848122
+ },
+ "ICC ~ U(0.15,0.35)|single imputation": {
+  "bias": -0.0023351954120570373,
+  "rmse": 0.06174571076867188,
+  "cover": 0.964,
+  "width": 0.26842129881443577
+ },
+ "ICC ~ U(0.15,0.35)|Bayesian completion": {
+  "bias": -0.0020201713634876626,
+  "rmse": 0.05923563314765752,
+  "cover": 0.956,
+  "width": 0.25608149041534795
+ },
+ "both misspecified|complete case": {
+  "bias": -0.009222056587287203,
+  "rmse": 0.06346252747519987,
+  "cover": 0.963,
+  "width": 0.27711562348350904
+ },
+ "both misspecified|naive": {
+  "bias": -0.007402068201209611,
+  "rmse": 0.06994805054362176,
+  "cover": 0.98,
+  "width": 0.32918573147523583
+ },
+ "both misspecified|single imputation": {
+  "bias": -0.006107532065986241,
+  "rmse": 0.05814157892272816,
+  "cover": 0.968,
+  "width": 0.2684305765182779
+ },
+ "both misspecified|Bayesian completion": {
+  "bias": -0.00638098894020716,
+  "rmse": 0.05689180465689442,
+  "cover": 0.965,
+  "width": 0.2549240159571293
+ }
+}
