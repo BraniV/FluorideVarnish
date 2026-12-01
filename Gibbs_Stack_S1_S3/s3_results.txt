@@ -1,8 +1,0 @@
-== correct models ==
-   RMSE : CC 0.0552  naive 0.0520  SI 0.0501  BC 0.0501
-   cover: CC 0.963  naive 0.956  SI 0.950  BC 0.969
-   BC reduces RMSE vs CC by 9%   (paper: 14% correct; 11-17% misspecified)
-== ICC ~ U(0.15,0.35) [misspecified] ==
-   RMSE : CC 0.0613  naive 0.0622  SI 0.0566  BC 0.0564
-   cover: CC 0.950  naive 0.975  SI 0.988  BC 0.988
-   BC reduces RMSE vs CC by 8%   (paper: 14% correct; 11-17% misspecified)
